@@ -318,7 +318,7 @@ Why is pipeline failure triage a better starting point than autonomous productio
 
 ## **4. Set Autonomy Boundaries and Human Control Points**
 
-### **Main objective:** Decide how much authority an AI agent should have and establish security guardrails to protect production environments.
+**Main objective:** Decide how much authority an AI agent should have and establish security guardrails to protect production environments.
 
 The biggest challenge in Agentic DevOps is not creating agents. It is granting them the correct level of autonomy.
 
