@@ -178,14 +178,12 @@ This is the practical value of combining GitHub Copilot, MCP, Azure DevOps, Graf
 4. Agentic DevOps complements traditional automation; it doesn't replace it.
 5. AI handles information-intensive groundwork; humans retain consequential decision-making.
 
-**Next unit:** Map day-to-day DevOps work to agentic opportunities.
 ---
-
 ## **3. Map Day-to-Day DevOps Work to Agentic Opportunities**
 
 ### **1. When should we use AI agents?**
 
-## Not every DevOps task needs an AI agent. The highest-value tasks generally have four characteristics:
+Not every DevOps task needs an AI agent. The highest-value tasks generally have four characteristics:
 
 1. **Frequency:** Occur regularly.
 2. **Context breadth:** Require information from multiple sources.
@@ -194,7 +192,7 @@ This is the practical value of combining GitHub Copilot, MCP, Azure DevOps, Graf
 
 ### **2. Agentic opportunities across the DevOps lifecycle**
 
-## **1. Plan and Track Work**
+**1. Plan and Track Work**
 
 Azure DevOps Boards + GitHub Copilot- Generate work item descriptions from requirements.
 - Summarize work items and sprint status.
@@ -249,7 +247,7 @@ Azure Copilot Agents- Observability agent: Correlates metrics, logs and dependen
 
 ### **3. Three filters to prioritize agentic opportunities**
 
-## These are particularly important for deciding which DevOps tasks to automate first.
+These are particularly important for deciding which DevOps tasks to automate first.
 
 | Filter | What to evaluate |
 | --- | --- |
@@ -275,7 +273,7 @@ Why?
 
 ### **4. Recommended starting point**
 
-## Microsoft recommends starting with:
+Microsoft recommends starting with:
 
 1. Build
 2. Test
@@ -285,7 +283,7 @@ These are generally high-frequency, lower-risk activities that help teams unders
 
 ### **Practical application to your Formpipe AKS project**
 
-## Here is how the five lifecycle phases map to your environment:
+Here is how the five lifecycle phases map to your environment:
 
 | Lifecycle | Your potential AI agent |
 | --- | --- |
@@ -301,7 +299,7 @@ It should collect evidence from Azure DevOps, Kubernetes, Grafana and Kibana, th
 
 ### **5. Revision notes – remember these points**
 
-## 1. Five DevOps lifecycle phases: Plan → Code → Build/Test → Release/Deploy → Operate/Monitor.
+1. Five DevOps lifecycle phases: Plan → Code → Build/Test → Release/Deploy → Operate/Monitor.
 2. Four characteristics of good agentic tasks: Frequency, context breadth, structured output and time consumption.
 3. Three prioritization filters: Frequency, context breadth and decision reversibility.
 4. Start with Build, Test and Code Review.
@@ -316,7 +314,6 @@ Why is pipeline failure triage a better starting point than autonomous productio
 **Next unit:** Set Autonomy Boundaries and Human Control Points.
 
 Share the next section. I'll continue with Section 4.
-
 ---
 ## **4. Set Autonomy Boundaries and Human Control Points**
 
