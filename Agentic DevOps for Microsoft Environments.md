@@ -156,7 +156,7 @@ The objective is not to replace DevOps engineers. It is to reduce manual investi
 - Approve consequential changes.
 - Maintain production accountability.
 
-### **Practical application to your Formpipe AKS environment**
+### **Practical application to your  AKS environment**
 
 Consider a failing AKS deployment:
 
@@ -281,7 +281,7 @@ Microsoft recommends starting with:
 
 These are generally high-frequency, lower-risk activities that help teams understand agent behavior before expanding into production operations.
 
-### **Practical application to your Formpipe AKS project**
+### **Practical application to your  AKS project**
 
 Here is how the five lifecycle phases map to your environment:
 
@@ -481,7 +481,7 @@ Increase autonomy only when confidence, outcome quality and audit evidence justi
 
 This documentation supports compliance audits, security reviews and team onboarding.
 
-### **Practical application: Formpipe AKS DevOps Agent**
+### **Practical application:  AKS DevOps Agent**
 
 ## Based on this module, I would define the following initial permissions:
 
@@ -603,7 +603,7 @@ It provides an auditable record of agent actions, supports compliance and helps 
 
 The important shift is from being an engineer who only writes pipelines and Terraform to an engineer who can design, integrate, secure and operate AI agents across DevOps workflows.
 
-For your Formpipe environment, the practical learning priorities are:
+For your  environment, the practical learning priorities are:
 
 1. GitHub Copilot Agent Mode.
 2. MCP architecture and custom MCP server development.
