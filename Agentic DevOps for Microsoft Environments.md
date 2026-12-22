@@ -312,7 +312,10 @@ Why is pipeline failure triage a better starting point than autonomous productio
 **Answer:** Pipeline triage is frequent, requires multi-source context and produces relatively reversible diagnostic outcomes. Production deployment has a much higher risk and lower decision reversibility.
 
 **Next unit:** Set Autonomy Boundaries and Human Control Points.
+
+
 ---
+
 ## **4. Set Autonomy Boundaries and Human Control Points**
 
 ### **Main objective:** Decide how much authority an AI agent should have and establish security guardrails to protect production environments.
