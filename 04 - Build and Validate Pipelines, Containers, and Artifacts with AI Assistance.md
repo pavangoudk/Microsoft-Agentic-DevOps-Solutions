@@ -165,7 +165,7 @@ Identify missing information before generating YAML.
 
 **Important:** Copilot-generated YAML is only a proposal. Review triggers, conditions, permissions, test execution and artifact paths before accepting it.
 
-Microsoft Learn## **4. Govern Build Workers, Runtime Agents and Remediation**
+## **4. Govern Build Workers, Runtime Agents and Remediation**
 
 **What are we learning?**
 
@@ -216,7 +216,7 @@ Never give an untrusted PR build access to production credentials or registry pu
 
 **DevOps takeaway:** Separate build and validation permissions from publishing permissions. AI can suggest fixes but cannot approve its own changes.
 
-Microsoft Learn## **5. Practical Exercise**
+## **5. Practical Exercise**
 
 Microsoft provides a hands-on exercise:
 
@@ -253,7 +253,7 @@ Focus on:
 | Least privilege | Restricts agent permissions |
 | Remediation | Fixes vulnerabilities and validates again |
 
-Microsoft Learn## **8. Apply This Knowledge to Your DevOps AI Agent**
+## **8. Apply This Knowledge to Your DevOps AI Agent**
 
 Imagine you give your agent this work item:
 
