@@ -89,7 +89,7 @@ Do not commit, push or merge.
 
 **Important:** A conflict-free merge doesn't mean the application works correctly. Always validate the combined changes.
 
-Microsoft Learn## **3. Define PR Acceptance Criteria and Verification Evidence**
+## **3. Define PR Acceptance Criteria and Verification Evidence**
 
 **What are we learning?**
 
@@ -120,7 +120,7 @@ For example, `terraform validate` passing doesn't prove that your storage accoun
 
 Also, evidence must belong to the exact commit being reviewed. If code changes after review, previous evidence may become outdated.
 
-Microsoft Learn## **4. Guide Copilot Repository Assistance with Context, Tools and Instructions**
+## **4. Guide Copilot Repository Assistance with Context, Tools and Instructions**
 
 **What are we learning?**
 
@@ -182,7 +182,7 @@ Never assume GitHub authentication automatically provides Azure permissions.
 
 **DevOps takeaway:** Give Copilot the right context and minimum required permissions, not unrestricted access.
 
-Microsoft Learn## **5. Govern Repository Contribution and Merge Authority**
+## **5. Govern Repository Contribution and Merge Authority**
 
 **What are we learning?**
 
@@ -220,7 +220,7 @@ Copilot reviewing code does not mean Copilot is authorized to approve or merge i
 
 Keep human approval and repository policies independent of AI-generated suggestions.
 
-Microsoft Learn## **6. Practical Exercise**
+## **6. Practical Exercise**
 
 Microsoft provides two practice options.
 
